@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36876719/README.md)
 # Shapley Value Attribution of Information Retrieval Models
 
 **An analysis from cooperative game theory**
@@ -58,4 +57,5 @@ Planned completion: March 2027.
 
 ## Author
 
-Alexander
+Alexander Morales
+Alexander.morales@unmsm.edu.pe
